@@ -10,7 +10,7 @@
     "format:check": "prettier --check ."
   },
   "devDependencies": {
-    "@slidev/cli": "53.2.1",
+    "@slidev/cli": "53.5.2",
     "@slidev/theme-seriph": "0.25.0",
     "playwright-chromium": "1.66.1",
     "prettier": "3.10.3"
